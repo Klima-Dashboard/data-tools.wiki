@@ -4,6 +4,12 @@ Auf dieser Seite sammeln wir alle Datenquellen und die notwendigen Informationen
 
 ## Statistische Ämter des Bundes und der Länder
 
+Das Statistische Bundesamt betreibt einen Dienst zur Abfrage von statistischen Daten: https://www-genesis.destatis.de/genesis/online
+
+Ein Abfrage der Daten per API ist möglich (https://www-genesis.destatis.de/genesis/online?Menu=Webservice#abreadcrumb). Vorher ist eine Registrierung unter https://www-genesis.destatis.de/genesis/online?Menu=RegistrierungForm&REGKUNDENTYP=001#abreadcrumb notwendig.
+
+Nutzung der Daten ist gemäß der [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0) möglich, siehe auch https://www.destatis.de/DE/Service/Impressum/copyright-genesis-online.html
+
 ## Marktstammdatenregister
 
 ## Kraftfahrt-Bundesamt
