@@ -2,7 +2,9 @@ Auf dieser Seite sammeln wir alle Datenquellen und die notwendigen Informationen
 
 # Bundesebene (Staatliche Angebote)
 
-## Statistische Ämter des Bundes und der Länder
+## Statistische Ämter des Bundes und der Länder (Regionalatlas)
+
+## Statistische Ämter des Bundes und der Länder (Genesis)
 
 Das Statistische Bundesamt betreibt einen Dienst zur Abfrage von statistischen Daten: https://www-genesis.destatis.de/genesis/online
 
