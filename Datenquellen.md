@@ -27,9 +27,13 @@ Nutzung der Daten ist gemäß der [Datenlizenz Deutschland – Namensnennung –
 `Sensor.community ist ein von vielen Mitwirkenden betriebenes, globales Sensornetzwerk, das open data Umweltdaten generiert. 
 Unsere Mission ist es, das Leben der Menschen zu inspirieren und zu bereichern, indem wir eine Plattform bieten.`
 
-## OpenSenseMap (https://opensensemap.org/)
+## OpenSenseBox (https://opensensemap.org/)
 
 `Unsere Vision ist es, die openSenseMap.org zur Wikipedia für Umweltdaten zu machen, um Bildung, Umwelt- und Klimaschutz, Begeisterung für MINT, Citizen Science, Open Data und Open Source zu wecken und zu fördern.`
+
+OpenSenseBox bietet eine umfangreiche API an, diese ist unter https://docs.opensensemap.org/ beschrieben.
+
+The data obtainable through the openSenseMap API at https://api.opensensemap.org/ is licensed under the [Public Domain Dedication and License 1.0](https://opendatacommons.org/licenses/pddl/summary/).
 
 # Landesebene
 
