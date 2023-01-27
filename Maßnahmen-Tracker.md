@@ -1,6 +1,6 @@
 # DIESE SEITE IST WORK IN PROGRESS!!!
 
-Zur Darstellung kommunaler Klimaschutz-Pläne, als Kontext für die im Klima-Dashboard erfassten Daten und zur Nachverfolgung von anvisierten Zielen und geplanten Maßnahmen werden wir eine neue Anwendung "Maßnahmen-Tracker" entwickeln. Nach derzeitigem Planungsstand werden wir die Anwendung vermutlich mit [Directus](https://github.com/directus) umsetzen.
+Zur Darstellung kommunaler Klimaschutz-Pläne, als Kontext für die im Klima-Dashboard erfassten Daten und zur Nachverfolgung von anvisierten Zielen und geplanten Maßnahmen werden wir eine neue Open-Source-Anwendung "Maßnahmen-Tracker" entwickeln. Nach derzeitigem Planungsstand werden wir die Anwendung vermutlich mit [Directus](https://github.com/directus) umsetzen.
 
 Vorbilder für unseren Maßnahmen-Tracker sind u.a. diese Projekte:
 
