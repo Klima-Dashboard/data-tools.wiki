@@ -4,12 +4,14 @@ Zur Darstellung kommunaler Klimaschutz-Pläne, als Kontext für die im Klima-Das
 
 Vorbilder für unseren Maßnahmen-Tracker sind u.a. diese Projekte:
 
-- https://github.com/kausaltech/kausal-watch
-- https://dashboard.ozg-umsetzung.de/
-- https://fragdenstaat.de/koalitionstracker/
-- https://dashboards.sdgindex.org/profiles/germany
-- https://github.com/open-sdg/open-sdg
-- https://sdg-portal.de/de/sdg-indikatoren/bad-belzig-stadt?goals[0]=1&goals[1]=2&goals[2]=3&goals[3]=4&goals[4]=5&goals[5]=6&goals[6]=7&goals[7]=8&goals[8]=9&goals[9]=10&goals[10]=11&goals[11]=12&goals[12]=13&goals[13]=14&goals[14]=15&goals[15]=16&goals[16]=17&showAverage=1&longTermComparison=1
+- [kausal-watch](https://github.com/kausaltech/kausal-watch)
+- [OZG-Dashboard](https://dashboard.ozg-umsetzung.de/)
+- [Koalitionstracker](https://fragdenstaat.de/koalitionstracker/)
+- [Sustainable Development Report](https://dashboards.sdgindex.org/profiles/germany)
+- [Open SDG](https://github.com/open-sdg/open-sdg)
+- [SDG-Portal](https://sdg-portal.de/de/sdg-indikatoren/bad-belzig-stadt?goals[0]=1&goals[1]=2&goals[2]=3&goals[3]=4&goals[4]=5&goals[5]=6&goals[6]=7&goals[7]=8&goals[8]=9&goals[9]=10&goals[10]=11&goals[11]=12&goals[12]=13&goals[13]=14&goals[14]=15&goals[15]=16&goals[16]=17&showAverage=1&longTermComparison=1)
+
+Ergänzungen zu weiteren ähnlichen Angeboten wären sehr willkommen!
 
 
 ## Datenmodell
