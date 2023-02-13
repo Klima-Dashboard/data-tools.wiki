@@ -10,6 +10,8 @@ Das Statistische Bundesamt betreibt einen Dienst zur Abfrage von statistischen D
 
 Ein Abfrage der Daten per API ist möglich (https://www-genesis.destatis.de/genesis/online?Menu=Webservice#abreadcrumb). Vorher ist eine Registrierung unter https://www-genesis.destatis.de/genesis/online?Menu=RegistrierungForm&REGKUNDENTYP=001#abreadcrumb notwendig.
 
+Bei dem Abruf von Rohdaten bietet sich die Rest-Methode "data/tablefile" an (https://www-genesis.destatis.de/genesisWS/rest/2020/data/tablefile, siehe Punkt 2.5.12 in der Doku [https://www-genesis.destatis.de:443/genesis/misc/GENESIS-Webservices_Einfuehrung.pdf](https://www-genesis.destatis.de/genesis/misc/GENESIS-Webservices_Einfuehrung.pdf). Wichtige URL-Parameter sind der Username, dass Password, der Name des Datensatzes (z.B. "32212-0001") und das Format. Aus unserer Sicht bietet sich insbesondere das Format "ffcsv" an. Durch die Angabe eines Zeitpunktes (z.B. 01.01.2023 01:00) lässt sich auch prüfen, ob es seit diesem Zeitpunkt neue Daten gibt.
+
 Nutzung der Daten ist gemäß der [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0) möglich, siehe auch https://www.destatis.de/DE/Service/Impressum/copyright-genesis-online.html
 
 ## Marktstammdatenregister
