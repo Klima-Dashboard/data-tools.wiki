@@ -2,7 +2,6 @@ Kopiervorlage zur Erfassung neuer Daten:
 
 ***
 
-
 # Daten-Quelle:
 - Name der Datenquelle
 - Link zur Wikiseite https://github.com/Klima-Dashboard/data-tools/wiki/Datenquellen (mit Sprungmarke)
