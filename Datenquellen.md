@@ -43,7 +43,7 @@ The data obtainable through the openSenseMap API at https://api.opensensemap.org
 
 ## Geoportal Brandenburg
 
-## maps.brandenburg.de
+## APW Auskunftsplattform Brandenburg (LfU)
 
 ## Landesamt für Umwelt Brandenburg
 
