@@ -30,6 +30,12 @@ Abgesehen davon ist auch ein Abruf von Daten per API (analog zu Destatis) mögli
 
 Nutzung der Daten ist gemäß der [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0) möglich, siehe auch https://www.regionalstatistik.de/genesis/online?Menu=Impressum#abreadcrumb
 
+## Regionalatlas Deutschland
+
+Der Regionalatlas Deutschland (https://regionalatlas.statistikportal.de/) ist ebenfalls ein Angebot der Statistische Ämter des Bundes und der Länder. Als kartenbasiertes Geo-Informations-System (GIS) des Anbieters Esri (https://www.esri.com/de-de/home) dient es vor allem der Datenvisualisierung. Als Datenquelle dient die Regionaldatenbank (s.o.), so dass der Regionalatlas für das Datendashboard nicht so interessant ist. Er lässt sich aber auch gut direkt in externe Webseiten (siehe z.B. https://bad-belzig.klima-daten.de/testseite-fuer-inhalte/) einbinden:
+
+`<object type="text/html" data="https://regionalatlas.statistikportal.de/?BL=DE&TB=TB1&TCode=AI001-5&ICode=AI0101&LYR=G&scl=288895&E=748199&N=5779579&Jhr=2015&clMet=equal-interval&clsn=8&pal=Red%203&opc=1 " style="height:300px; width:100%; border:none"></object>` 
+
 
 ## Marktstammdatenregister
 
