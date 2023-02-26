@@ -2,17 +2,32 @@ Auf dieser Seite sammeln wir alle Datenquellen und die notwendigen Informationen
 
 # Bundesebene (Staatliche Angebote)
 
-## Statistische Ämter des Bundes und der Länder (Regionalatlas)
+## Destatis (Statistisches Bundesamt)
 
-## Statistische Ämter des Bundes und der Länder (Genesis)
-
-Das Statistische Bundesamt betreibt einen Dienst zur Abfrage von statistischen Daten: https://www-genesis.destatis.de/genesis/online
+Das Statistische Bundesamt betreibt einen Genesis-Dienst (siehe https://de.wikipedia.org/wiki/GENESIS_%28Statistik%29) zur Abfrage von statistischen Daten: https://www-genesis.destatis.de/genesis/online 
 
 Ein Abfrage der Daten per API ist möglich (https://www-genesis.destatis.de/genesis/online?Menu=Webservice#abreadcrumb). Vorher ist eine Registrierung unter https://www-genesis.destatis.de/genesis/online?Menu=RegistrierungForm&REGKUNDENTYP=001#abreadcrumb notwendig.
 
 Bei dem Abruf von Rohdaten bietet sich die Rest-Methode "data/tablefile" an (https://www-genesis.destatis.de/genesisWS/rest/2020/data/tablefile, siehe Punkt 2.5.12 in der Doku [https://www-genesis.destatis.de:443/genesis/misc/GENESIS-Webservices_Einfuehrung.pdf](https://www-genesis.destatis.de/genesis/misc/GENESIS-Webservices_Einfuehrung.pdf). Wichtige URL-Parameter sind der Username, dass Password, der Name des Datensatzes (z.B. "32212-0001") und das Format. Aus unserer Sicht bietet sich insbesondere das Format "ffcsv" an. Durch die Angabe eines Zeitpunktes (z.B. 01.01.2023 01:00) lässt sich auch prüfen, ob es seit diesem Zeitpunkt neue Daten gibt.
 
 Nutzung der Daten ist gemäß der [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0) möglich, siehe auch https://www.destatis.de/DE/Service/Impressum/copyright-genesis-online.html
+
+
+## Regionaldatenbank (Statistische Ämter des Bundes und der Länder)
+
+Mit der "Regionaldatenbank" ist noch ein zweiter Genesis-Dienst relevant. 
+
+Ein Datenabruf ist hier (anders als bei Destatis) auch relativ einfach über die "GENESIS-Download-Area" möglich. Der Download-Link lautet jeweils https://www.regionalstatistik.de/genesisws/downloader/00/tables/XXXXXXXXXXX_00.csv. XXXXXXXXXXX steht dabei für die jeweiligen Tabellennummer. Die Suche nach "bodenfläche" unter https://www.regionalstatistik.de/genesis/online führt z.B. zu diesem Ergebnis bei dem 12 möglicherweise passende Tabellen gefunden werden:
+![Image](https://user-images.githubusercontent.com/664428/221419045-4d6b6549-9aaf-46bf-8480-c0c6ba3bfefd.png)
+
+Sobald die richtige Tabelle identifiziert ist (hier z.B. "33111-01-02-5-B"), ist damit auch der Download-Link klar (in diesem Fall dann also https://www.regionalstatistik.de/genesisws/downloader/00/tables/33111-01-02-5-B_00.csv). 
+
+Weitere Informationen zur GENESIS-Download-Area unter https://www.regionalstatistik.de/genesis/misc/Anleitung_DownloadArea.pdf
+
+Abgesehen davon ist auch ein Abruf von Daten per API (analog zu Destatis) möglich. Die Base-URL lautet hier https://www.regionalstatistik.de/genesisws/rest/2020/. 
+
+Nutzung der Daten ist gemäß der [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0) möglich, siehe auch https://www.regionalstatistik.de/genesis/online?Menu=Impressum#abreadcrumb
+
 
 ## Marktstammdatenregister
 
