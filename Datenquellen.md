@@ -10,6 +10,8 @@ Ein Abfrage der Daten per API ist möglich (https://www-genesis.destatis.de/gene
 
 Bei dem Abruf von Rohdaten bietet sich die Rest-Methode "data/tablefile" an (https://www-genesis.destatis.de/genesisWS/rest/2020/data/tablefile, siehe Punkt 2.5.12 in der Doku [https://www-genesis.destatis.de:443/genesis/misc/GENESIS-Webservices_Einfuehrung.pdf](https://www-genesis.destatis.de/genesis/misc/GENESIS-Webservices_Einfuehrung.pdf). Wichtige URL-Parameter sind der Username, dass Password, der Name des Datensatzes (z.B. "32212-0001") und das Format. Aus unserer Sicht bietet sich insbesondere das Format "ffcsv" an. Durch die Angabe eines Zeitpunktes (z.B. 01.01.2023 01:00) lässt sich auch prüfen, ob es seit diesem Zeitpunkt neue Daten gibt.
 
+Der Name des Datensatzes muss zunächst über die Suche (z.B. https://www-genesis.destatis.de/genesisWS/rest/2020//find/find?username=XXXXX&password=XXXXX&term=Bodenfl%C3%A4che&category=all&pagelength=20&language=de ermittelt werden. Das Ergebnis zeigt dann zu dem gesuchten Begriff verschiedene sog. Objekte an. Abhängig von diesen muss die Datenabfrage dann z.B. über "cubes" oder "tables" erfolgen. Die "tables" kommen dabei der Darstellung im Web am nächsten und sind besser verständlich. 
+
 Nutzung der Daten ist gemäß der [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0) möglich, siehe auch https://www.destatis.de/DE/Service/Impressum/copyright-genesis-online.html
 
 
