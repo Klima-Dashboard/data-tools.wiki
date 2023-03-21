@@ -34,7 +34,7 @@ Da in Wordpress auch sehr einfach systemfremde Inhalte eingebettet werden könne
 
 ## Keycloak
 
-SSO - Infos folgen
+Keycloak ist das meistgenutzte Open Source SSO Tool. Es unterstützt alle modernen Authentifizierung- und Authorisierungsprotokolle. Wir nutzen für unsere Services das sogenannte OpenID Protokoll, welches gleichzeitig Authentifizierung (basierend auf OAuth2) als auch Autorisierung beinhaltet und nutzen hierfür Keycloak Identity Provider. Keycloak ist also der zentrale Ort an dem alle unsere Nutzerkonten gespeichert werden, die dann in den verschiedenen Services genutzt werden können. Die verschiedenen Berechtigungen für die einzelnen Services werden ebenfalls bei Keycloak Eingestellt, sodass für einen Account die Rechte für jeden Service genau zugeschnitten werden können.
 
 ## Maßnahmen-Tracker
 
