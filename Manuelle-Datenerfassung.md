@@ -16,7 +16,10 @@ Die Datensätze bestehen von 3 Teile:
 <img width="842" alt="Bildschirm­foto 2023-03-21 um 16 53 05" src="https://user-images.githubusercontent.com/117283253/226665635-364d6eb9-cf51-433c-9443-a6e4f73aeda4.png">
 
 4- Um die Änderung zu übernehmen, auf “Done” klicken.
+
 5 - In das neue Fenster wieder auf “Done” klicken.
+
 6- Auf “Deploy” klicken.
+
 7- Um den Prozess zu starten, auf den kleinen Knopf neben "Daten erfassen" klicken.
 
