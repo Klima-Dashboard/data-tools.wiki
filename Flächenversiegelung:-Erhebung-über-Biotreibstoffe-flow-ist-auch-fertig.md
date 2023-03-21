@@ -21,5 +21,6 @@ eine Beispiel Query für Influxdb:
   `|> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)`
 
   `|> yield(name: "mean")`
+
 ![Bildschirm­foto 2023-03-21 um 17 28 42](https://user-images.githubusercontent.com/117283253/226676236-8bb2f4af-f399-43b1-b120-3335d0eb26b3.png)
 
