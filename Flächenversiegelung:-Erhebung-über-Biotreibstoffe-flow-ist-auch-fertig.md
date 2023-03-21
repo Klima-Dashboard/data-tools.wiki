@@ -12,8 +12,13 @@ eine Beispiel Query für Influxdb:
 
 `from(bucket: "Destatis")`
   `|> range(start: v.timeRangeStart, stop: v.timeRangeStop)`
+
   `|> filter(fn: (r) => r["_measurement"] == "bioethanol")`
+
   `|> filter(fn: (r) => r["_field"] == "TRS001" or r["_field"] == "TRS002" or r["_field"] == "TRS003")`
+
   `|> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)`
+
   `|> yield(name: "mean")`
+
 ![Bildschirm­foto 2023-03-21 um 17 25 22](https://user-images.githubusercontent.com/117283253/226675092-1d053fe3-2300-4eca-99fd-aa4211048255.png)
