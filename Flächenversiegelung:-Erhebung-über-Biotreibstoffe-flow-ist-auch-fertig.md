@@ -11,6 +11,7 @@
 eine Beispiel Query für Influxdb:
 
 `from(bucket: "Destatis")`
+
   `|> range(start: v.timeRangeStart, stop: v.timeRangeStop)`
 
   `|> filter(fn: (r) => r["_measurement"] == "bioethanol")`
