@@ -6,9 +6,9 @@
 4. Hier wird geprüft, ob es sich bei den Daten um Bio-Ethanol oder Bio-Diesel handelt.
 5. Basierend auf 4 werden Datum und Messung eingestellt.
 6. Die in Schritt 5 abgerufenen Daten werden hier geändert, damit sie für die Speicherung in der Datenbank kompatibel sind.
-7. Die Daten werden an die Datenbank gesendet und in Bucket Destatis gespeichert.
+7. Die Daten werden an die Datenbank gesendet und im Bucket "Destatis" gespeichert.
 
-eine Beispiel Query für Influxdb:
+Eine Beispiel Query für Influxdb:
 
 `from(bucket: "Destatis")`
 
