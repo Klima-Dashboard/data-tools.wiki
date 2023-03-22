@@ -70,6 +70,8 @@ The data obtainable through the openSenseMap API at https://api.opensensemap.org
 
 ## Landesamt für Umwelt Brandenburg
 
+## UFZ - Helmholtz-Zentrum für Umweltforschung GmbH
+
 ## Solaratlas Brandenburg
 
 ## Forst Brandenburg
