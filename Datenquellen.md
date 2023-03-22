@@ -68,7 +68,7 @@ The data obtainable through the openSenseMap API at https://api.opensensemap.org
 
 ## APW Auskunftsplattform Brandenburg (LfU)
 
-## Landesamt für Umwelt Brandenburg
+## Landesamt für Umwelt Brandenburg (LfU)
 
 ## UFZ - Helmholtz-Zentrum für Umweltforschung GmbH
 
