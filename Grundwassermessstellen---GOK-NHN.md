@@ -13,7 +13,7 @@ Alle diese dateien sollen in Wordpress unter “/uploads/Grundwasser-Messungen/g
 
 ***
 ## B- NodeRed Flow
-1- Hier kann man mit Klick auf den kleinen Knopf den Prozess manuell starten. 
+B-1- Hier kann man mit Klick auf den kleinen Knopf den Prozess manuell starten. 
 Außerdem sind in diesem Node alle Station-IDs  definiert. Um eine neue Station-ID hinzuzufügen:
 - auf diesem Node doppelklicken,
 
@@ -25,6 +25,20 @@ Außerdem sind in diesem Node alle Station-IDs  definiert. Um eine neue Station-
 
 ![Bildschirm­foto 2023-03-23 um 15 11 20](https://user-images.githubusercontent.com/117283253/227236180-183e738b-60b9-459f-a772-4641f816da61.png)
 
+B-2- Dieser Node trennt Station-IDs und schickt einzelne Station-IDs zum nächsten Schritt.
+
+B-3- Um zu verhindern Adressen im lauf der Flow übergeschrieben werden, speichern wir diese Information in eine neue JavaScript Variable (msg.temp)
+
+B-5- Anhand von msg.temp wird in diesem Node Adresse zu Metadaten eingebaut und gelesen. 
+
+B-6,B-7- Die Metadaten werden hier von CSV format zu eine JS Array umgewandelt und in eine Variable gespeichert(8)
+
+B-8- Anhand von msg.temp wird in diesem Node Adresse zu Messreihen eingebaut und gelesen. 
+
+B-9- Die Mesreihen werden hier von CSV format zu eine JS Array umgewandelt
+
+10- Die in Schritt 9 gelesene Daten werden hier geändert, damit sie für die Speicherung in der Datenbank kompatibel sind.
+11- Die Daten werden an die Datenbank gesendet und im Bucket "apw" gespeichert.
 
 
 
