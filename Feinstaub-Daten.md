@@ -8,6 +8,7 @@ Außerdem sind in diesem Node alle Sensoren definiert. Um eine neue Sensor hinzu
 - auf diesem Node doppelklicken,
 
 - In die neue Fenster  auf “...” Feld klicken,
+
 ![Bildschirm­foto 2023-03-23 um 11 51 09](https://user-images.githubusercontent.com/117283253/227181791-20a84e8d-c517-43f4-8de3-642db86f3ddd.png)
 
 - Im nächsten Fenster kann man eine neue Sensor-ID hinzufügen.
