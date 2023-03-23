@@ -13,6 +13,9 @@ Alle diese dateien sollen in Wordpress unter “/uploads/Grundwasser-Messungen/g
 
 ***
 ## B- NodeRed Flow
+![Bildschirm­foto 2023-03-23 um 14 49 06](https://user-images.githubusercontent.com/117283253/227242262-c1776710-586b-43f8-b22e-9e11eb339646.png)
+
+
 B-1- Hier kann man mit Klick auf den kleinen Knopf den Prozess manuell starten. 
 Außerdem sind in diesem Node alle Station-IDs  definiert. Um eine neue Station-ID hinzuzufügen:
 - auf diesem Node doppelklicken,
