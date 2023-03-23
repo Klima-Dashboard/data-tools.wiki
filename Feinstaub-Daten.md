@@ -7,7 +7,11 @@ Außerdem sind in diesem Node alle Sensoren definiert. Um eine neue Sensor hinzu
 auf diesem Node doppelklicken,
 In die neue Fenster  auf “...” Feld klicken,
 Im nächsten Fenster kann man eine neue Sensor-ID hinzufügen.
+
 2- Dieser Node trennt Sensor Informationen und schickt einzelne Sensor-IDs zum nächsten Schritt .
+
 3- Anhand von Sensor-ID von zweiten Schritt werden Informationen von API nachgefragt. 
+
 4- Die in Schritt 3 abgerufenen Daten werden hier geändert, damit sie für die Speicherung in der Datenbank kompatibel sind.
+
 5- Die Daten werden an die Datenbank gesendet und im Bucket "Feinstaub" gespeichert.
