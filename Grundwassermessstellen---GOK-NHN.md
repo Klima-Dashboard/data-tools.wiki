@@ -13,3 +13,12 @@ Alle diese dateien sollen in Wordpress unter “/uploads/Grundwasser-Messungen/g
 
 ***
 ## B- NodeRed Flow
+1- Hier kann man mit Klick auf den kleinen Knopf den Prozess manuell starten. 
+Außerdem sind in diesem Node alle Station-IDs  definiert. Um eine neue Station-ID hinzuzufügen:
+- auf diesem Node doppelklicken,
+
+- In die neue Fenster  auf “...” Feld klicken,
+
+- Im nächsten Fenster soll man ID (Ordner-Name von A-2 z.B. 37413750 ) und Station-Geodaten in json hinzufügen.
+
+
