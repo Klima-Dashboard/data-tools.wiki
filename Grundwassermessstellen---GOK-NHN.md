@@ -18,10 +18,13 @@ Außerdem sind in diesem Node alle Station-IDs  definiert. Um eine neue Station-
 - auf diesem Node doppelklicken,
 
 - In die neue Fenster  auf “...” Feld klicken,
+
 ![Bildschirm­foto 2023-03-23 um 15 15 15](https://user-images.githubusercontent.com/117283253/227236088-d58c16de-868e-46b5-9b85-74fef4379bbe.png)
 
 - Im nächsten Fenster soll man ID (Ordner-Name von A-2 z.B. 37413750 ) und Station-Geodaten in json hinzufügen.
+
 ![Bildschirm­foto 2023-03-23 um 15 11 20](https://user-images.githubusercontent.com/117283253/227236180-183e738b-60b9-459f-a772-4641f816da61.png)
+
 
 
 
