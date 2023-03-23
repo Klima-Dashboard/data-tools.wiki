@@ -1,7 +1,12 @@
 
 <img width="940" alt="Bildschirm­foto 2023-03-23 um 11 01 03" src="https://user-images.githubusercontent.com/117283253/227174018-fc18f503-2d14-4c5f-8034-afd18f42a979.png">
 
-1- Hier kann man mit Klick auf den kleinen Knopf den Prozess manuell starten. Außerdem sind in diesem Node alle Boxen definiert. Um eine neue Box-Id hinzuzufügen:
+1- Hier kann man mit Klick auf den kleinen Knopf den Prozess manuell starten. Die Flow wird jede Minute automatisch durchgeführt. Dieses Intervall ist auch in diesem Node zu anpassen. 
+
+![Bildschirm­foto 2023-03-23 um 11 51 09 2](https://user-images.githubusercontent.com/117283253/227188056-9769b05e-30d6-448c-aed4-21cd96bc4cd8.png)
+
+
+Außerdem sind in diesem Node alle Boxen definiert. Um eine neue Box-Id hinzuzufügen:
 
 - auf diesem Node doppelklicken,
 
