@@ -37,8 +37,9 @@ B-8- Anhand von msg.temp wird in diesem Node Adresse zu Messreihen eingebaut und
 
 B-9- Die Mesreihen werden hier von CSV format zu eine JS Array umgewandelt
 
-10- Die in Schritt 9 gelesene Daten werden hier geändert, damit sie für die Speicherung in der Datenbank kompatibel sind.
-11- Die Daten werden an die Datenbank gesendet und im Bucket "apw" gespeichert.
+B-10- Die in Schritt 9 gelesene Daten werden hier geändert, damit sie für die Speicherung in der Datenbank kompatibel sind.
+
+B-11- Die Daten werden an die Datenbank gesendet und im Bucket "apw" gespeichert.
 
 
 
