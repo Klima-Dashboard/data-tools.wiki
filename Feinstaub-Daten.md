@@ -4,9 +4,11 @@
 Die Flow wird jede Minute automatisch durchgeführt. Dieses Intervall ist auch in diesem Node zu anpassen.
 
 Außerdem sind in diesem Node alle Sensoren definiert. Um eine neue Sensor hinzuzufügen:
-auf diesem Node doppelklicken,
-In die neue Fenster  auf “...” Feld klicken,
-Im nächsten Fenster kann man eine neue Sensor-ID hinzufügen.
+- auf diesem Node doppelklicken,
+
+- In die neue Fenster  auf “...” Feld klicken,
+
+- Im nächsten Fenster kann man eine neue Sensor-ID hinzufügen.
 
 2- Dieser Node trennt Sensor Informationen und schickt einzelne Sensor-IDs zum nächsten Schritt .
 
