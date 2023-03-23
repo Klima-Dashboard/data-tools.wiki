@@ -23,3 +23,9 @@
 4- Die in Schritt 3 abgerufenen Daten werden hier geändert, damit sie für die Speicherung in der Datenbank kompatibel sind.
 
 5- Die Daten werden an die Datenbank gesendet und im Bucket "OpenSenseMap" gespeichert.
+
+***
+
+github issue: [data-tool #2](https://github.com/orgs/Klima-Dashboard/projects/1?pane=issue&itemId=13517566)
+
+grafana: [Dashboard](https://grafana.bad-belzig.klima-daten.de/dashboards/f/WOeQg05Vz/opensensemap)
