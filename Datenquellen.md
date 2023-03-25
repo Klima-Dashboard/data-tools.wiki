@@ -37,6 +37,15 @@ Der Regionalatlas Deutschland (https://regionalatlas.statistikportal.de/) ist eb
 `<object type="text/html" data="https://regionalatlas.statistikportal.de/?BL=DE&TB=TB1&TCode=AI001-5&ICode=AI0101&LYR=G&scl=288895&E=748199&N=5779579&Jhr=2015&clMet=equal-interval&clsn=8&pal=Red%203&opc=1 " style="height:300px; width:100%; border:none"></object>` 
 
 
+## Open Data Portal des Rhein-Kreis Neuess
+
+Das Open-Data-Portal des Rhein-Kreis Neuss bietet enthält einige interessante Datenbestände, teilweise auch für das ganze Bundesgebiet. Diese Daten können sehr komfortable recherchiert, gefiltert und abgerufen werden.
+
+URL der Startseite https://opendata.rhein-kreis-neuss.de
+API Dokumentation: https://opendata.rhein-kreis-neuss.de/api/v2/console
+
+
+
 ## Marktstammdatenregister
 
 ## Kraftfahrt-Bundesamt
