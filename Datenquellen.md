@@ -48,6 +48,11 @@ API Dokumentation: https://opendata.rhein-kreis-neuss.de/api/v2/console
 
 ## Marktstammdatenregister
 
+
+Beispiel-API-Call: https://www.marktstammdatenregister.de/MaStR/Einheit/EinheitJson/GetErweiterteOeffentlicheEinheitStromerzeugung?sort=&page=1&pageSize=10&group=&filter=Landkreis~ct~%27mittelmark%27~and~Bundesland~eq~%271400%27
+
+Inoffizielle API-Doku: https://marktstammdaten.api.bund.dev/
+
 ## Kraftfahrt-Bundesamt
 
 ## Deutscher Wetterdienst
