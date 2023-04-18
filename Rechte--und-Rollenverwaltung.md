@@ -1,4 +1,4 @@
-# Rechte- und Rollenverwaltung
+## Rollen
 
 Wir verwenden Keycloak als Tool zur Rollenverwaltung. In gibt es für jede Anwendung (in Keycloak Client genannt) verschiedene Client-Rollen, die die Rollen in den jeweiligen Anwendungen wiederspiegeln. Die Rollen, die für die verschiedenen Clients existieren, werden von der jeweiligen Applikation vorgegeben. In allen Fällen existiert jedoch eine Admin Rolle (komplette Zugriffsrechte) und eine Reader Rolle (Read only Rechte).
 
