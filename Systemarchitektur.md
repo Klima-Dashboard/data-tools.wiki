@@ -10,13 +10,15 @@ Node-RED ist ein sogenanntes „Low Code“-Werkzeug um unterschiedliche Sensore
 
 ## InfluxDB
 
-https://www.influxdata.com/products/influxdb/
+https://www.influxdata.com/products/influxdb
 
 Für die Speicherung der in Node-RED erfassten und aufbereiteten Daten werden wir InfluxDB einsetzen. Dieses Datenbanksystem ist speziell für die Erfassung von Zeitreihen („time series“) ausgelegt. InfluxDB ist mit Abstand das beliebteste System für diesen Anwendungszweck und bereits seit fast 10 Jahren am Markt.
 
+Doku: https://docs.influxdata.com
+
 ## Grafana
 
-https://grafana.com/grafana/
+https://grafana.com/grafana
 
 Obwohl InfluxDB auch eine eigene Oberfläche für die Auswertung und Visualisierung der gespeicherten Daten bereitstellt, werden wir für diesen Zweck das deutlich mächtigere Grafana einsetzen. Diese seit 2014 verfügbare Software bietet eine große Bandbreite an Darstellungsformen (wie z.B. Zeitbasierte Graphen, Heatmaps, Linien- und Kreisdiagramme, Ampeldarstellungen , Tabellen, Karten, ...) durch die unterschiedliche (Echtzeit-)Daten (natürlich auch aus den Themenbereichen „Wetter“, „Wasser“, „Energie“, Wald“ oder „Landwirtschaft“) hervorragend dargestellt werden können. Einzelne Datenvisualisierungen („panels“) können thematisch zu komplexeren, interaktiven Dashboards zusammengestellt werden. Sowohl einzelne Panele als auch ganze Dashboards können in externe Webseiten (wie die o.g. WordPress-Seite) eingebunden oder in die sozialen Netzwerke geteilt werden. Nutzer:innen können über die Oberfläche eigene Dashboards zusammenstellen oder eigene Datenvisualisierungen generieren.
 
@@ -33,6 +35,8 @@ Da in Wordpress auch sehr einfach systemfremde Inhalte eingebettet werden könne
 Über entsprechende Plugins lassen sich in Wordpress einfach Formular-Generatoren einbinden, die für die manuellen Dateneingabe von nicht- maschinenlesbaren Daten genutzt werden können. So können auch sehr einfach zukünftige Mitmachaktionen wie z.B. Citizen Science Projekte umgesetzt werden.
 
 ## Keycloak
+
+https://www.keycloak.org
 
 Keycloak ist das meistgenutzte Open Source SSO Tool. Es unterstützt alle modernen Authentifizierung- und Authorisierungsprotokolle. Wir nutzen für unsere Services das sogenannte OpenID Protokoll, welches gleichzeitig Authentifizierung (basierend auf OAuth2) als auch Autorisierung beinhaltet und nutzen hierfür Keycloak Identity Provider. Keycloak ist also der zentrale Ort an dem alle unsere Nutzerkonten gespeichert werden, die dann in den verschiedenen Services genutzt werden können. Die verschiedenen Berechtigungen für die einzelnen Services werden ebenfalls bei Keycloak Eingestellt, sodass für einen Account die Rechte für jeden Service genau zugeschnitten werden können. Keycloak besitzt auch noch viele weitere Möglichkeiten, wie das anbinden von anderen Identity Providern (Github, Google, Facebook, ...), Two Factor Authentication, sowie eine Integrierte Oberfläche zur Nutzererstellung und Verwaltung.
 
