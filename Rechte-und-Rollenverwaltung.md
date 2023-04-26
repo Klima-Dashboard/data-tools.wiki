@@ -10,5 +10,5 @@ In Keycloak gibt es für jede Anwendung (in Keycloak Client genannt) verschieden
 Zusätzlich zu den einzelnen Rollen gibt es Gruppen, die bestimmte Rollen für alle Anwendungen aufeinmal zuweisen. Wir haben eine Admin-Gruppe, eine Editor-Gruppe und eine Reader-Gruppe. In den meisten Fällen sollte es ausreichen, einem Nutzer eine Gruppe zuzuweisen.
 
 ## Influxdb
-Eine Ausnahme für unser Rollenmodell stellt InfluxDB dar. Influxdb unterstützt momentan leider noch keine Integration mit keycloak ([ InfluxDB 2.0: Support for OAuth authentication #13188 ](https://github.com/influxdata/influxdb/issues/13188). Direkter Zugriff zu InfluxDB sollte allerdings auch nur für Entwickler und Administratoren relevant sein. Solltet Ihr dennoch aus irgendeinem Grund direkten Zugriff zu InfluxDB benötigen, so wendet euch bitte ebenfalls an mh@tpwd.de.
+Eine Ausnahme für unser Rollenmodell stellt InfluxDB dar. Influxdb unterstützt momentan leider noch keine Integration mit keycloak ([ InfluxDB 2.0: Support for OAuth authentication #13188 ](https://github.com/influxdata/influxdb/issues/13188)). Direkter Zugriff zu InfluxDB sollte allerdings auch nur für Entwickler und Administratoren relevant sein. Solltet Ihr dennoch aus irgendeinem Grund direkten Zugriff zu InfluxDB benötigen, so wendet euch bitte ebenfalls an mh@tpwd.de.
 
