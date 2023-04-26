@@ -1,6 +1,6 @@
 ## Registrierung
 
-Wir verwenden Keycloak als Tool zur Nutzerverwaltung. Neue Nutzer können ganz einfach über die [Keycloak Nutzeroberfläche](https://keycloak.klima-daten.de/realms/klima-dashboard/login-actions/registration?client_id=account-console&tab_id=ZTl_S4Q1K6Y) angelegt werden. Zur Registrierung gelangt Ihr auch über die verschiedenen Logins von Wordpress, Node-RED oder Grafana. Als neue*r Nutzer*in habt Ihr erstmal nur Lesezugriff auf die verschiedenen Applikationen.
+Wir verwenden Keycloak als Tool zur Nutzerverwaltung. Neue Nutzer können ganz einfach über die [Keycloak Nutzeroberfläche](https://keycloak.klima-daten.de/realms/klima-dashboard/login-actions/registration?client_id=account-console&tab_id=ZTl_S4Q1K6Y) angelegt werden. Zur Registrierung gelangt Ihr auch über die verschiedenen Logins von Wordpress, Node-RED oder Grafana. Als neue\*r Nutzer\*in habt Ihr erstmal nur Lesezugriff auf die verschiedenen Applikationen.
 
 ## Rollen
 
