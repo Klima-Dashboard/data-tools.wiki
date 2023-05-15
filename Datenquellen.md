@@ -92,6 +92,8 @@ The data obtainable through the openSenseMap API at https://api.opensensemap.org
 
 ## Energiesteckbriefe der Energieagentur Brandenburg
 
+https://github.com/Klima-Dashboard/data/tree/main/Energieagentur%20Brandenburg
+
 ## datenadler.de - Das Open-Data-Portal für Brandenburg
 
 # Lokale Angebote
