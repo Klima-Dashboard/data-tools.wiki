@@ -1,7 +1,3 @@
-**------------------------------**
-**Hier brauchen wir noch einen Einstiegstext!**
-**------------------------------**
-
 [1. Systemarchitektur](https://github.com/Klima-Dashboard/data-tools/wiki/1.-Systemarchitektur)
 
 [2. Datenquellen](https://github.com/Klima-Dashboard/data-tools/wiki/2.-Datenquellen)
