@@ -6,7 +6,7 @@ Bei der Wahl der Softwarekomponenten wurde großen Wert darauf gelegt, dass dies
 
 Weitere Informationen zu den einzelnen Systemkomponenten sind unter [Systemarchitektur](https://github.com/Klima-Dashboard/data-tools/wiki/1.-Systemarchitektur) zu finden.
 
-Im Rahmen des Initialprojekts wurden bereits eine Vielzahl von Datenquellen angebunden. Die Daten kamen dabei aus unterschiedlichen Quellen: Sensoren, Schnittstellen, Dokumente. Unter Datenquellen](https://github.com/Klima-Dashboard/data-tools/wiki/2.-Datenquellen) sind die verschiedenen Quellen und die genaue Art der Anbindung beschrieben. 
+Im Rahmen des Initialprojekts wurden bereits eine Vielzahl von Datenquellen angebunden. Die Daten kamen dabei aus unterschiedlichen Quellen: Sensoren, Schnittstellen, Dokumente. Unter [Datenquellen](https://github.com/Klima-Dashboard/data-tools/wiki/2.-Datenquellen) sind die verschiedenen Quellen und die genaue Art der Anbindung beschrieben. 
 
 Um eine zentrale Nutzer:innen-, Rollen- und Rechte-Verwaltung zu ermöglichen, setzt das Projekt auf ein separates "Identity und Access Management (IAM)". Dieses ist unter [Rechte und Rollenverwaltung](https://github.com/Klima-Dashboard/data-tools/wiki/3.-Rechte-und-Rollenverwaltung) ausführlicher beschrieben. 
 
