@@ -10,6 +10,8 @@ Im Rahmen des Initialprojekts wurden bereits eine Vielzahl von Datenquellen ange
 
 Um eine zentrale Nutzer:innen-, Rollen- und Rechte-Verwaltung zu ermöglichen, setzt das Projekt auf ein separates "Identity und Access Management (IAM)". Dieses ist unter [Rechte und Rollenverwaltung](https://github.com/Klima-Dashboard/data-tools/wiki/3.-Rechte-und-Rollenverwaltung) ausführlicher beschrieben. 
 
+Informationen zur Nutzung personenbezogener Daten sind unter [Datenschutz](https://github.com/Klima-Dashboard/data-tools/wiki/4.-Datenschutz) zu finden. 
+
 Allgemeine Fragen und konkrete Nutzungsszenarien werden unter [FAQ](https://github.com/Klima-Dashboard/data-tools/wiki/5.-FAQ) beantwortet. 
 
 Sie haben Fragen oder Anregungen zum Projekt und der Dokumentation? Nutzen Sie gerne den [Diskussionsbereich](https://github.com/orgs/Klima-Dashboard/discussions) oder senden Sie eine E-Mail an klima-dashboard@smart-village.solutions.
